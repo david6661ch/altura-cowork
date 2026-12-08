@@ -1,0 +1,98 @@
+:root{
+    /* paleta de colores */
+    --color-bs: #0F1720;/*Fondo general*/
+    --color-surface: #1A2535;/* Tarjetas de espacios, opiniones y precios*/
+    --color-footer: #131D2A; /*Pie de página*/
+    --color-accent: #FFB347; /*Botones, íconos, etiquetas, título destacado*/
+    --color-text: #FFFFFF; /*Títulos y texto principal*/
+    --color-muted: #94A3B8; /*Párrafos secundarios*/
+    --color-on-accent: #0F1720; /*Texto sobre fondo ámbar*/
+    --color-error: #FF6B6B;/*Campo de correo inválido*/
+
+    /*Fuente de texto*/
+
+
+    /* espaciados*/
+    --espaciado-s: 0.5rem;
+    --espaciado-m: 1rem;
+    --espaciado-l: 1.5rem;
+    --espaciado-xl: 2rem;
+}
+
+body{
+    background-color: var(--color-bs);
+    font-family: "Poppins", Montserrat;
+}
+
+header{
+    border-bottom: 0.75px var(--color-muted) solid;
+}
+
+.navbar-brand{
+    color: var(--color-accent);
+    /* font-size: 1rem; */
+}
+.navbar-brand strong{
+    color: var(--color-text);
+    font-size:2rem;
+}
+.navbar-toggler{
+    border-radius: 2rem;
+    border-color: var(--color-accent);
+}
+h1{
+    font-weight: 700;
+    font-size: 3rem;
+    color: var(--color-text);
+}
+
+.resaltado{
+    color: var(--color-accent)
+}
+p{
+    color: var(--color-muted)
+}
+
+#inicio{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    flex-wrap: wrap;
+    gap: 1.2em;
+    padding: auto;
+}
+
+.correo #ingresa-correo,
+.boton{
+    border-radius: 2rem;
+    padding: 0.5rem 2rem;
+}
+.correo #ingresa-correo{
+    background-color: var(--color-bs);
+    border: solid 0.1rem var(--color-surface);
+}
+.boton{
+    background-color: var(--color-accent);
+    border-style: none;
+    font-weight: 700;
+}
+.indicador {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--espaciado-s);
+    padding: var(--espaciado-s) var(--espaciado-m);
+    border-radius: 999px;
+    background-color: var(--color-accent);
+    color: var(--color-accent);
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+.indicador::before {
+    content: "";
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background-color: var(--color-accent);
+}
