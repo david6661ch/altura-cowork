@@ -62,20 +62,7 @@ p{
     padding: auto;
 }
 
-.correo #ingresa-correo,
-.boton{
-    border-radius: 2rem;
-    padding: 0.5rem 2rem;
-}
-.correo #ingresa-correo{
-    background-color: var(--color-bs);
-    border: solid 0.1rem var(--color-surface);
-}
-.boton{
-    background-color: var(--color-accent);
-    border-style: none;
-    font-weight: 700;
-}
+
 .indicador {
     display: inline-flex;
     align-items: center;
